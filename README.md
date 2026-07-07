@@ -2,12 +2,13 @@
 
 # What This Is
 
-A variant of the module for rancid (https://www.shrubbery.net/rancid/) with improved support for Fortinet devices.
+A variant of the module for rancid (https://www.shrubbery.net/rancid/) with
+improved support for Fortinet FortiOS devices.
 
 The most significant change at this point is that this version permits ssh
 login with a private key.
 
-While much of the autoenable/etc code remains for consistency, Fortigate does
+While much of the autoenable/etc code remains for consistency, FortiOS does
 not have this concept so attempting to use related options will not be useful.
 
 ## Installation Requirements
@@ -50,7 +51,7 @@ fortigate-full;command;fortigate::GetSystem;get system status
 fortigate-full;command;fortigate::GetConf;show full-configuration
 ```
 
-These may be enhanced in future.
+These may be enhanced in future as development continues.
 
 There is some suggestion that rather than requiring a specific `fnlogin`,
 that traditional `clogin` will work to, albeit you may need to provide
