@@ -80,7 +80,8 @@ automation-stich`.  In order to have rancid obtain a full copy of the
 config including these things, the user must be a member of the 
 `super_admin` profile (which gives them read-write access).  In this event,
 ensure you protect the ssh key by all the usual sorts of means that you
-might employ for automated processes using highly priviliged accounts.
+might employ for automated processes using highly priviliged accounts, and
+limit access to the account on the Fortigate.
 
 If Fortinet ever change this, let me (and the whole rancid/oxidized/reddit/etc
 communities) know.
@@ -90,6 +91,7 @@ Hence:
 ```
 config system admin
     edit "rancid"
+        set trusthost1 10.0.1.1 255.255.255.255
         set accprofile "super_admin"
         set ssh-public-key1 "ssh-ed25519 AAAAC.......STLS/1"
         next
